@@ -1,0 +1,25 @@
+# Compiled Java classes
+*.class
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*.swo
+*~
+
+# Build artifacts
+bin/
+out/
+target/
+*.jar
+*.war
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test outputs
+.coverage
+htmlcov/
